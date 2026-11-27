@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.DS_Store
+*.log
+*.bak*
+# built by src/build.py
+site/

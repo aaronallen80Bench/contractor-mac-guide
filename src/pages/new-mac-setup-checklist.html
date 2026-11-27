@@ -1,0 +1,120 @@
+title: New Office Mac Setup Checklist: Getting a Mac Ready to Run All Day
+description: A step-by-step checklist for setting up a new office Mac that stays on around the clock: accounts, FileVault, sleep and power settings, battery backup, network and backups.
+h1: New office Mac setup checklist: getting a Mac ready to run all day
+category: Computers
+icon: check
+summary: Accounts, security, sleep and power settings, network and backups, in order, with where each setting lives.
+order: 7
+---
+<p class="lede">A Mac that runs your office around the clock needs a few settings most home users never touch. This checklist walks through them in order, from before you open the box to the last test before you leave it running. Menu names are from recent versions of macOS; older versions may label things slightly differently.</p>
+
+<h2>Before you open the box</h2>
+<ul class="checklist">
+<li><strong>Decide whose Apple Account the Mac uses.</strong> For a shared office computer, use an account tied to a business email address the company controls, not an employee's personal account. If that person leaves, the business shouldn't lose access to the Mac.</li>
+<li><strong>Have a password manager ready.</strong> You're about to create an admin password, a FileVault recovery key and a backup drive password. They belong in a password manager the owner can reach, not on a sticky note.</li>
+<li><strong>Pick a name</strong> for the computer, like "Office Mac." It shows up on the network and in backups.</li>
+<li><strong>Set up the desk first.</strong> Battery backup, ethernet, monitor, keyboard and mouse should all be in place. See our <a href="/guides/office-desk-setup">desk setup guide</a>.</li>
+</ul>
+
+<h2>First start</h2>
+<ul class="checklist">
+<li><strong>Connect ethernet before you turn it on</strong>, so Setup Assistant uses the wired connection.</li>
+<li><strong>Create the first account as an administrator.</strong> Use a strong password and store it in the password manager.</li>
+<li><strong>Skip migrating from an old computer</strong> unless you really need its files. A clean start avoids carrying years of old apps and settings onto the new machine.</li>
+<li><strong>Set up Touch ID</strong> when asked, with fingerprints from the people who will approve things on this Mac.</li>
+</ul>
+
+<h2>Updates</h2>
+<ul class="checklist">
+<li><strong>Install all updates right away</strong> in <em>System Settings, General, Software Update</em>.</li>
+<li><strong>Turn on automatic security responses and system files.</strong> In the same place, open the automatic updates options. Security fixes should install on their own.</li>
+<li><strong>Consider leaving major macOS upgrades manual.</strong> A new major version can change how apps behave. Wait a few weeks, confirm your agent software and other key apps support it, then upgrade on a quiet day.</li>
+</ul>
+
+<h2>Accounts for the people who use it</h2>
+<ul class="checklist">
+<li><strong>Give each regular user their own account</strong> in <em>System Settings, Users &amp; Groups</em>, so files, browser logins and email stay separate.</li>
+<li><strong>Use standard (non-admin) accounts for everyday work</strong> where you can. Software installs and system changes then need an admin password, which stops a lot of accidents.</li>
+<li><strong>Keep at least two people who know the admin password</strong>, usually the owner and the office manager.</li>
+</ul>
+
+<h2>Security</h2>
+<ul class="checklist">
+<li><strong>Turn on FileVault</strong> in <em>System Settings, Privacy &amp; Security</em>. It encrypts the drive, so a stolen Mac doesn't mean stolen files.</li>
+<li><strong>Save the FileVault recovery key</strong> in the password manager. Without it, a forgotten password can mean a locked drive.</li>
+<li><strong>Turn on the firewall</strong> in <em>System Settings, Network, Firewall</em>.</li>
+<li><strong>Require a password when the screen locks</strong> in <em>System Settings, Lock Screen</em>.</li>
+<li><strong>Turn on Find My Mac</strong> in the Apple Account settings, so a stolen machine can be located or erased.</li>
+</ul>
+<div class="note"><p><strong>FileVault and restarts.</strong> With FileVault on, a Mac that restarts (after an update or a power outage) stops at the login screen until someone enters a password. Nothing else runs until then, including your agents. That's the security working as designed. Plan for it: keep the Mac on a battery backup so outages rarely cause restarts, schedule updates for when someone is in the office, and make sure two people know how to unlock it.</p></div>
+
+<h2>Keep it awake</h2>
+<p>These are the settings that turn a Mac into a computer that works all night. On a desktop Mac they're in <em>System Settings, Energy</em> (called Energy Saver on older versions).</p>
+<ul class="checklist">
+<li><strong>Prevent automatic sleeping when the display is off.</strong> The screen can go dark; the computer keeps working.</li>
+<li><strong>Wake for network access.</strong> Lets other devices and services reach the Mac.</li>
+<li><strong>Start up automatically after a power failure.</strong> If the battery backup runs out, the Mac comes back on by itself when power returns. (With FileVault on, it will wait at the login screen; see above.)</li>
+<li><strong>Let the display turn off</strong> after a few minutes in <em>System Settings, Lock Screen</em>. It saves power and screen life without stopping any work.</li>
+</ul>
+
+<h2>Battery backup</h2>
+<ul class="checklist">
+<li><strong>Connect the UPS to the Mac with its USB cable.</strong> macOS recognizes many UPS models and adds battery options to the Energy settings.</li>
+<li><strong>Set it to shut down cleanly</strong> when the UPS battery gets low, rather than losing power mid-task.</li>
+<li><strong>Test it once:</strong> with nothing important running, unplug the UPS from the wall and confirm the Mac, monitor and router stay on.</li>
+</ul>
+
+[[products]]
+Battery backup (UPS) with USB | Lets the Mac shut down cleanly on its own | ups battery backup pure sine wave
+[[/products]]
+
+<h2>Network</h2>
+<ul class="checklist">
+<li><strong>Make ethernet the first connection.</strong> In <em>System Settings, Network</em>, use the menu at the bottom of the list to set the service order with Ethernet at the top. Leave Wi-Fi on as a fallback.</li>
+<li><strong>Give the Mac a reserved address</strong> in your router's settings (often called a DHCP reservation), so it's always at the same place on your network.</li>
+<li><strong>Turn on remote access only if you need it.</strong> Screen Sharing and Remote Login are in <em>System Settings, General, Sharing</em>. Allow only specific users, and turn off anything you aren't using.</li>
+</ul>
+
+<h2>Backups</h2>
+<ul class="checklist">
+<li><strong>Set up Time Machine</strong> to an external drive in <em>System Settings, General, Time Machine</em>, and turn on backup encryption.</li>
+<li><strong>Add an off-site copy</strong>: a cloud backup service or a rotating drive.</li>
+<li><strong>Restore one test file</strong> to prove it works.</li>
+</ul>
+<p>Our <a href="/guides/small-office-backup">small office backup guide</a> explains the options.</p>
+
+[[products]]
+Portable SSD for Time Machine | Fast, quiet backup drive | portable ssd 2tb usb-c
+[[/products]]
+
+<h2>Software</h2>
+<ul class="checklist">
+<li><strong>Install the password manager</strong> and its browser extension for each user.</li>
+<li><strong>Install your agent software</strong> and the browser it works in, then sign in to the business apps it needs.</li>
+<li><strong>Turn off notifications you don't need</strong> in <em>System Settings, Notifications</em>, so pop-ups don't cover the screen when someone needs to step in.</li>
+<li><strong>Remove apps you won't use.</strong> Fewer apps means fewer updates and fewer surprises.</li>
+</ul>
+
+<h2>The final test</h2>
+<ul class="checklist">
+<li>Restart the Mac and confirm everything you need comes back once someone logs in.</li>
+<li>Leave it overnight with the display off, and confirm in the morning that the work you scheduled actually ran.</li>
+<li>Check Time Machine shows backups from overnight.</li>
+<li>Write the important facts on one page: who has the admin password, where the recovery key lives, how to unlock after an outage. Store it with the password manager's emergency kit.</li>
+</ul>
+
+<h2>Where each setting lives</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Setting</th><th>Where to find it</th></tr></thead>
+<tbody>
+<tr><td>Software updates</td><td>System Settings, General, Software Update</td></tr>
+<tr><td>User accounts</td><td>System Settings, Users &amp; Groups</td></tr>
+<tr><td>FileVault</td><td>System Settings, Privacy &amp; Security</td></tr>
+<tr><td>Firewall</td><td>System Settings, Network, Firewall</td></tr>
+<tr><td>Sleep and power failure</td><td>System Settings, Energy</td></tr>
+<tr><td>Display off and screen lock</td><td>System Settings, Lock Screen</td></tr>
+<tr><td>Network service order</td><td>System Settings, Network, menu at the bottom of the list</td></tr>
+<tr><td>Screen Sharing, Remote Login</td><td>System Settings, General, Sharing</td></tr>
+<tr><td>Time Machine</td><td>System Settings, General, Time Machine</td></tr>
+</tbody></table></div>
+<p>Still choosing the Mac itself? Start with <a href="/guides/mac-for-ai-agents">how to choose a Mac to run AI agents</a>.</p>

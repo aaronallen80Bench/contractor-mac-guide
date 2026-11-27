@@ -1,0 +1,86 @@
+title: Backup and Storage for a Small Office: A Plain 3-2-1 Plan
+description: A simple backup plan for a small office Mac: Time Machine to an external drive, an off-site copy, when a NAS makes sense, and why file sync is not a backup.
+h1: Backup and storage for a small office: a plain 3-2-1 plan
+category: Backup and storage
+icon: drive
+summary: Time Machine, an off-site copy and, when it helps, a NAS. A backup plan you can set up in an afternoon.
+order: 4
+---
+<p class="lede">The office computer holds your estimates, invoices, contracts, job photos and, increasingly, the working files your AI agents create every day. Drives fail, laptops get stolen, offices flood, and people delete the wrong folder. A backup plan for a small office doesn't need an IT department. It needs a couple of drives, one off-site copy, and ten minutes a month to check it works.</p>
+
+<h2>What you're protecting against</h2>
+<ul>
+<li><strong>Drive failure.</strong> Every drive fails eventually, SSDs included. Usually without warning.</li>
+<li><strong>Accidental deletion.</strong> The most common loss by far: someone deletes or overwrites the wrong file.</li>
+<li><strong>Theft, fire and flood.</strong> Anything in the office can disappear at once, backups included.</li>
+<li><strong>Ransomware.</strong> Malicious software that encrypts your files, including any backup drive it can reach.</li>
+<li><strong>Sync mistakes.</strong> A cloud folder that faithfully copies a deletion to every device.</li>
+</ul>
+<p>No single backup covers all five. That is why the standard advice is the 3-2-1 rule.</p>
+
+<h2>The 3-2-1 rule</h2>
+<p>Keep <strong>3</strong> copies of anything important, on <strong>2</strong> different kinds of storage, with <strong>1</strong> copy somewhere other than the office. For a small office Mac, that usually means:</p>
+<ol>
+<li>The working copy on the Mac itself.</li>
+<li>A Time Machine backup on an external drive next to the Mac.</li>
+<li>An off-site copy: a cloud backup service, or a second drive that lives somewhere else and gets swapped regularly.</li>
+</ol>
+
+<div class="tablewrap"><table>
+<thead><tr><th>Option</th><th>Protects against</th><th>Doesn't protect against</th><th>Effort</th></tr></thead>
+<tbody>
+<tr><td>Time Machine to external drive</td><td>Drive failure, deletion, a bad update</td><td>Theft, fire, flood; ransomware that reaches the drive</td><td>Set and forget</td></tr>
+<tr><td>Cloud backup service</td><td>Theft, fire, flood, drive failure</td><td>Slow to restore everything at once</td><td>Set and forget; monthly fee</td></tr>
+<tr><td>Rotating drive kept off-site</td><td>Theft, fire, flood, ransomware</td><td>Anything since the last swap</td><td>Someone has to swap it</td></tr>
+<tr><td>NAS in the office</td><td>Drive failure (with two drives), shared storage</td><td>Theft, fire, flood unless also copied off-site</td><td>Some setup</td></tr>
+<tr><td>File sync (cloud drive folders)</td><td>Losing a single device</td><td>Deletions and bad edits that sync everywhere</td><td>None, but it isn't a backup</td></tr>
+</tbody></table></div>
+
+<h2>Layer one: Time Machine to an external drive</h2>
+<p>Time Machine is built into every Mac. Plug in a drive, open <em>System Settings, General, Time Machine</em>, add the drive as a backup disk, and it backs up every hour on its own. It keeps hourly backups for the past day, daily backups for the past month and weekly backups for as long as there is room. That history is what saves you when someone notices on Friday that a file was overwritten on Tuesday.</p>
+<p><strong>How big a drive?</strong> Plan on at least two to three times the amount of data on the Mac, so Time Machine can keep a useful history. For a Mac with 1 TB internal, a 2 TB to 4 TB backup drive is sensible.</p>
+<p><strong>SSD or hard drive?</strong> A portable SSD is small, silent and fast, and has no moving parts to wear out. A desktop hard drive costs less per terabyte and is fine for backups, which don't need speed. Either works. For a Mac that runs all day, a quiet SSD is pleasant to sit next to.</p>
+<p>Turn on encryption when Time Machine asks. If the drive is ever lost or stolen, nobody can read it without the password. Store that password in your password manager.</p>
+
+[[products]]
+Portable SSD, 2 TB or larger | Fast, silent Time Machine drive | portable ssd 2tb usb-c
+Desktop external hard drive | Low cost per terabyte for backups | desktop external hard drive 8tb
+[[/products]]
+
+<h2>Layer two: an off-site copy</h2>
+<p>A backup drive sitting next to the Mac doesn't survive the same fire, flood or break-in. You need one copy that lives somewhere else. There are two common ways to do it.</p>
+<p><strong>A cloud backup service.</strong> A small app on the Mac copies your files to the provider's servers continuously. You pay a monthly or yearly fee, and you don't have to remember anything. Look for a service that keeps old versions and deleted files for at least 30 days, encrypts your data, and lets you restore single files from a web page as well as order a full restore. Read the plan details carefully: some plans cover only one computer, and some exclude external drives unless you turn them on.</p>
+<p><strong>A rotating drive.</strong> Buy two identical portable drives. One stays plugged in, the other lives at the owner's house. Swap them every week or two. It costs nothing monthly, and an unplugged drive can't be reached by ransomware. The weak point is people: it only works if someone actually does the swap.</p>
+<p>Many offices do both: a cloud service for convenience and a rotating drive as the copy nothing online can touch.</p>
+
+[[products]]
+Second portable SSD for rotation | The copy that lives off-site | portable ssd 2tb usb-c
+[[/products]]
+
+<h2>Optional layer: a NAS for shared files</h2>
+<p>A NAS (network-attached storage) is a small box with two or more drives that sits on your network. Everyone in the office can reach the same shared folders, and with two mirrored drives inside, one drive can fail without losing anything. Most NAS boxes can also act as a Time Machine destination for several Macs at once and copy themselves to a cloud service.</p>
+<p>A NAS makes sense when more than one or two people need the same files from different computers, or when the photo archive has outgrown a single external drive. It is not a backup on its own. Mirrored drives protect against a drive failing, not against a deletion, ransomware or a fire, so the NAS still needs its own off-site copy.</p>
+<p>A two-bay unit is plenty for most small offices. Buy drives sold for NAS use, which are designed to run around the clock.</p>
+
+[[products]]
+Two-bay NAS | Shared office storage and Time Machine for several Macs | 2-bay nas synology
+NAS hard drives | Drives designed to run 24/7 | nas hard drive 8tb
+[[/products]]
+
+<h2>Sync is not backup</h2>
+<p>Cloud drive folders such as iCloud Drive, Dropbox, Google Drive and OneDrive are excellent for sharing and working from several devices. But they copy changes everywhere, including deletions and overwrites. Most keep some version history, but the length varies by plan and it is easy to miss the window. Treat sync folders as a convenience and back them up like anything else.</p>
+
+<h2>Working storage for photos and archives</h2>
+<p>If job photos, drone images or scanned documents are filling the Mac's internal drive, move the older archive to a fast external SSD and leave the current year on the Mac. Make sure that external drive is included in your backups. By default Time Machine leaves other external drives out of its backups, so open its options and take that drive off the excluded list.</p>
+
+<h2>Test it: the monthly ten minutes</h2>
+<ul class="checklist">
+<li>Open Time Machine and confirm the latest backup is from today.</li>
+<li>Restore one file you don't need to a different folder and open it.</li>
+<li>Check the cloud backup app says it's current, and restore one file from the web.</li>
+<li>Swap the rotating drive, if you use one.</li>
+<li>Look at free space on every backup drive. Replace a drive that is nearly full or is several years old.</li>
+</ul>
+<p>A backup you've never restored from is a guess. These ten minutes turn it into a plan.</p>
+
+<p>Setting up a new office Mac? Backups are one step in our <a href="/guides/new-mac-setup-checklist">new Mac setup checklist</a>.</p>
